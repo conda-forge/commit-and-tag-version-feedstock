@@ -1,5 +1,5 @@
 context:
-  version: "13.6.2"
+  version: "13.6.3"
 
 package:
   name: commit-and-tag-version
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/commit-and-tag-version/-/commit-and-tag-version-${{ version }}.tgz
-  sha256: 1321d0611c4ca5591820b520284ac419b170ccb8f02ab66ca86fe5b491c8561b
+  sha256: c81d7e55472e00783279f63102b4f199a0cf4556f647b3c86f0772f20f0361fe
 
 build:
   number: 0
